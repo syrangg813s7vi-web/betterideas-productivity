@@ -1,0 +1,11 @@
+[book]
+authors = ["整理自 Better Ideas 视频字幕"]
+language = "zh"
+src = "src"
+title = "Better Ideas 生产力系统与工具"
+description = "从 Better Ideas 117 期视频字幕中提炼的生产力、自律、专注与成长方法论"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = "https://github.com/syrangg813s7vi-web/betterideas-productivity"

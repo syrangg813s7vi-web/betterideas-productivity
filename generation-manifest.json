@@ -1,0 +1,75 @@
+{
+  "generated_at": "2026-03-28T01:14:08.292015Z",
+  "input_dir": "/root/clawd/workspace/betterideas-transcripts",
+  "transcript_count": 117,
+  "parts": [
+    {
+      "part_title": "第一部分：生产力基础",
+      "chapters": [
+        {
+          "slug": "chapter-01-rebuild-operating-system",
+          "title": "第1章 重建你的个人操作系统"
+        },
+        {
+          "slug": "chapter-02-reduce-friction",
+          "title": "第2章 先减少阻力，再谈意志力"
+        },
+        {
+          "slug": "chapter-03-environment-design",
+          "title": "第3章 环境设计比热血更可靠"
+        }
+      ]
+    },
+    {
+      "part_title": "第二部分：自律与习惯",
+      "chapters": [
+        {
+          "slug": "chapter-04-discipline-action",
+          "title": "第4章 自律不是狠，而是重复行动"
+        },
+        {
+          "slug": "chapter-05-motivation",
+          "title": "第5章 别等动力，先制造动量"
+        },
+        {
+          "slug": "chapter-06-identity",
+          "title": "第6章 身份认同决定习惯上限"
+        }
+      ]
+    },
+    {
+      "part_title": "第三部分：时间与专注",
+      "chapters": [
+        {
+          "slug": "chapter-07-time-management",
+          "title": "第7章 时间管理的本质是注意力分配"
+        },
+        {
+          "slug": "chapter-08-deep-work",
+          "title": "第8章 长时间专注是可以训练出来的"
+        },
+        {
+          "slug": "chapter-09-digital-distraction",
+          "title": "第9章 数字时代的分心治理"
+        }
+      ]
+    },
+    {
+      "part_title": "第四部分：学习与成长",
+      "chapters": [
+        {
+          "slug": "chapter-10-learning-system",
+          "title": "第10章 学习不是囤知识，而是改变行为"
+        },
+        {
+          "slug": "chapter-11-energy",
+          "title": "第11章 能量管理是所有成长的底盘"
+        },
+        {
+          "slug": "chapter-12-growth-loop",
+          "title": "第12章 用迭代循环推动长期成长"
+        }
+      ]
+    }
+  ]
+}
